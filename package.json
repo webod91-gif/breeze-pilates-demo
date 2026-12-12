@@ -1,0 +1,9 @@
+{
+  "name": "breeze-pilates-booking-demo",
+  "private": true,
+  "type": "module",
+  "description": "브리즈 필라테스 예약 시연 앱 (가상의 스튜디오)",
+  "scripts": {
+    "test": "node --test"
+  }
+}
